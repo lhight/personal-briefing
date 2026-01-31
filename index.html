@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Today — Personal Briefing</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <header class="top">
+    <div class="top-row">
+      <div class="brand">
+        <span class="brand-mark">●</span>
+        <span class="brand-name">Today</span>
+      </div>
+      <div class="top-center">Saturday, January 31</div>
+      <div class="top-right">
+        <button class="pill">Streams</button>
+        <button class="pill pill-outline">Saved</button>
+        <div class="avatar">L</div>
+      </div>
+    </div>
+
+    <div class="ticker" aria-label="Markets ticker">
+      <div class="ticker-inner">
+        <div class="ticker-item"><span class="symbol">BTC</span><span class="price">42,380.12</span><span class="change down">-1.2%</span></div>
+        <div class="ticker-item"><span class="symbol">ETH</span><span class="price">2,312.45</span><span class="change up">+0.8%</span></div>
+        <div class="ticker-item"><span class="symbol">NVDA</span><span class="price">905.20</span><span class="change up">+2.4%</span></div>
+        <div class="ticker-item"><span class="symbol">AAPL</span><span class="price">188.32</span><span class="change down">-0.4%</span></div>
+        <div class="ticker-item"><span class="symbol">SOL</span><span class="price">112.08</span><span class="change up">+3.1%</span></div>
+        <div class="ticker-item"><span class="symbol">SPY</span><span class="price">497.23</span><span class="change up">+0.6%</span></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="column">
+      <h2 class="section-title">Top Signals</h2>
+      <p class="section-subtitle">10 things worth your attention across email, X, and the web.</p>
+
+      <article class="card card-top">
+        <div class="card-source">Email · From: Render Defense</div>
+        <h3 class="card-title">Q2 security roadmap draft is ready for review</h3>
+        <p class="card-body">Updated SOC 2 milestones, AI governance checklist, and vendor risk heatmap for SMB clients.</p>
+        <div class="card-meta">
+          <span class="badge badge-important">Priority</span>
+          <span class="meta-time">2h ago</span>
+        </div>
+      </article>
+
+      <article class="card card-top">
+        <div class="card-source">Web · Stratechery</div>
+        <h3 class="card-title">The next wave of AI infrastructure consolidation</h3>
+        <p class="card-body">Why hyperscalers will look more like regulated utilities, and what that means for security architecture.</p>
+        <div class="card-meta">
+          <span class="badge">Deep read</span>
+          <span class="meta-time">This morning</span>
+        </div>
+      </article>
+
+      <article class="card card-top">
+        <div class="card-source">X · @naval</div>
+        <h3 class="card-title">"Security is a tax until it isn’t. The best founders treat it like product infrastructure."</h3>
+        <p class="card-body">Short thread on when to invest in security teams vs. buying managed services.</p>
+        <div class="card-meta">
+          <span class="badge">Thread</span>
+          <span class="meta-time">5h ago</span>
+        </div>
+      </article>
+    </section>
+
+    <section class="column">
+      <h2 class="section-title">From Your Inbox</h2>
+      <p class="section-subtitle">Starred and priority senders only.</p>
+
+      <article class="card">
+        <div class="card-source">Email · From: Dior Communications</div>
+        <h3 class="card-title">Fragrance storytelling assets – Spring 2026</h3>
+        <p class="card-body">New campaign photography and copy angles for home and personal fragrance launches.</p>
+        <div class="card-meta">
+          <span class="meta-time">Today · 09:12</span>
+          <button class="link">Open in Gmail →</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-source">Email · From: Notion</div>
+        <h3 class="card-title">Weekly build log – Ram &amp; Rose site</h3>
+        <p class="card-body">3 tasks completed, 2 in progress: scent stories layout, product detail wireframes, and Shopify integration plan.</p>
+        <div class="card-meta">
+          <span class="meta-time">Yesterday · 18:04</span>
+          <button class="link">Open in Gmail →</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-source">Email · From: BlueBubbles</div>
+        <h3 class="card-title">New message volume summary for Dope</h3>
+        <p class="card-body">Signal, Telegram, and iMessage volume for the last 7 days with top contacts.</p>
+        <div class="card-meta">
+          <span class="meta-time">Yesterday · 11:32</span>
+          <button class="link">Open in Gmail →</button>
+        </div>
+      </article>
+    </section>
+
+    <section class="column">
+      <h2 class="section-title">From X &amp; The Web</h2>
+      <p class="section-subtitle">Streams you follow, minus the noise.</p>
+
+      <article class="card">
+        <div class="card-source">X · Founders / Operators</div>
+        <h3 class="card-title">"If you don’t own your security narrative, a regulator eventually will."</h3>
+        <p class="card-body">A 6-tweet thread on building security posture as a competitive edge rather than a checkbox.</p>
+        <div class="card-meta">
+          <span class="badge">Saved</span>
+          <span class="meta-time">3h ago</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-source">Web · NYT</div>
+        <h3 class="card-title">How small colleges are quietly rebuilding their tech stacks</h3>
+        <p class="card-body">Case studies on higher ed institutions modernizing infrastructure on limited budgets.</p>
+        <div class="card-meta">
+          <span class="badge">Higher ed</span>
+          <span class="meta-time">Today · 07:45</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-source">Web · Le Labo Journal</div>
+        <h3 class="card-title">Scent as atmosphere, not accessory</h3>
+        <p class="card-body">On treating fragrance as architecture for time and space – notes for Ram &amp; Rose positioning.</p>
+        <div class="card-meta">
+          <span class="badge">Fragrance</span>
+          <span class="meta-time">2d ago</span>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <script src="scripts/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,234 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background: #f4f2ed;
+  color: #151310;
+  -webkit-font-smoothing: antialiased;
+}
+
+.top {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: linear-gradient(to bottom, #f4f2ed, rgba(244,242,237,0.92));
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(0,0,0,0.04);
+}
+
+.top-row {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0.9rem 1.5rem 0.6rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-weight: 500;
+}
+
+.brand-mark {
+  width: 9px;
+  height: 9px;
+  border-radius: 999px;
+  background: #151310;
+}
+
+.brand-name {
+  font-family: 'Playfair Display', serif;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 0.78rem;
+}
+
+.top-center {
+  font-size: 0.82rem;
+  color: #6f6a63;
+}
+
+.top-right {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.pill {
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  border: none;
+  background: #151310;
+  color: #f4f2ed;
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.pill-outline {
+  background: transparent;
+  color: #151310;
+  border: 1px solid rgba(21,19,16,0.15);
+}
+
+.avatar {
+  width: 26px;
+  height: 26px;
+  border-radius: 999px;
+  background: #151310;
+  color: #f4f2ed;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.78rem;
+}
+
+.ticker {
+  border-top: 1px solid rgba(0,0,0,0.04);
+  border-bottom: 1px solid rgba(0,0,0,0.04);
+  background: #e6e1d7;
+  overflow: hidden;
+}
+
+.ticker-inner {
+  display: inline-flex;
+  align-items: center;
+  gap: 1.75rem;
+  padding: 0.45rem 1.5rem;
+  white-space: nowrap;
+  animation: ticker-scroll 40s linear infinite;
+}
+
+.ticker-item {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.35rem;
+  font-size: 0.8rem;
+}
+
+.symbol {
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.price {
+  font-variant-numeric: tabular-nums;
+}
+
+.change {
+  font-size: 0.76rem;
+}
+
+.change.up { color: #1b7c4b; }
+.change.down { color: #b13b37; }
+
+@keyframes ticker-scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.layout {
+  max-width: 1200px;
+  margin: 1.5rem auto 2.5rem;
+  padding: 0 1.5rem;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.1rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 0.2rem;
+}
+
+.section-subtitle {
+  font-size: 0.82rem;
+  color: #7c776f;
+  margin-bottom: 0.9rem;
+}
+
+.card {
+  background: #f9f7f2;
+  border-radius: 12px;
+  padding: 0.9rem 1rem 0.95rem;
+  box-shadow: 0 10px 30px rgba(15,10,5,0.04);
+  border: 1px solid rgba(0,0,0,0.03);
+  margin-bottom: 0.85rem;
+}
+
+.card-top {
+  border-left: 2px solid #151310;
+}
+
+.card-source {
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #8a837a;
+  margin-bottom: 0.35rem;
+}
+
+.card-title {
+  font-size: 0.98rem;
+  font-weight: 500;
+  margin-bottom: 0.4rem;
+}
+
+.card-body {
+  font-size: 0.85rem;
+  color: #524c45;
+  margin-bottom: 0.55rem;
+}
+
+.card-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.meta-time {
+  font-size: 0.75rem;
+  color: #9b948a;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  padding: 0.15rem 0.6rem;
+  font-size: 0.7rem;
+  background: #e2ddd4;
+  color: #4b453d;
+}
+
+.badge-important {
+  background: #151310;
+  color: #f4f2ed;
+}
+
+.link {
+  background: none;
+  border: none;
+  padding: 0;
+  font-size: 0.78rem;
+  color: #3630a3;
+  cursor: pointer;
+}
+
+@media (max-width: 900px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}
